@@ -14,7 +14,7 @@
       "Yasmi@yas (F5BA5D1D-67E5-4FA7-9A47-C4C6E6BD5871)"
     ],
     "bots": {
-      "farm": { "status": "on", "min_version": "0.0.4" },
+      "farm": { "status": "on", "min_version": "0.0.1" },
       "uni": { "status": "on", "min_version": "0.0.4" },
       "rp": { "status": "on", "min_version": "0.0.4" },
       "hunt": { "status": "off", "min_version": "0.0.5" },
