@@ -17,9 +17,9 @@
       "farm": { "status": "on", "min_version": "0.0.1" },
       "uni": { "status": "on", "min_version": "0.0.4" },
       "rp": { "status": "on", "min_version": "0.0.4" },
-      "hunt": { "status": "off", "min_version": "0.0.5" },
-      "filler": { "status": "off", "min_version": "0.0.5" },
-      "trade": { "status": "off", "min_version": "0.0.5" },
+      "hunt": { "status": "on", "min_version": "0.0.5" },
+      "filler": { "status": "on", "min_version": "0.0.5" },
+      "trade": { "status": "on", "min_version": "0.0.5" },
       "target": { "status": "on", "min_version": "0.0.1" }
     }
   },
